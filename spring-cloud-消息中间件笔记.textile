@@ -7,6 +7,7 @@ https://blog.csdn.net/qq_34273222/article/details/78810799
 export_path:/usr/local/bin:$PATH
 source .bash_profile 使配置生效
 
+
 brew update  更新brew；
 brew install {应用名，如git} 安装软件
 
